@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-Employee attrition is one of the biggest challenges for HR teams. Simply knowing the overall attrition rate is not enough—organizations need to understand **why employees leave** and **which factors contribute the most to attrition**.
+Employee attrition is one of the biggest challenges for HR teams. Simply knowing the overall attrition rate is not enough—organizations need to understand **which characteristics are associated with employees leaving** and **which factors contribute the most to attrition**.
 
 This project analyzes employee attrition using Power BI and DAX by transforming raw HR data into an interactive dashboard that supports HR decision-making.
 
@@ -32,10 +32,10 @@ This dashboard answers important HR business questions such as:
 - What is the overall employee attrition rate?
 - Which department experiences the highest attrition?
 - Which job roles are most affected?
-- Does monthly income influence employee attrition?
-- Does overtime increase employee attrition?
+- How does attrition vary by monthly income?
+- How does attrition vary by overtime status?
 - Is poor work-life balance associated with higher attrition?
-- Does job satisfaction impact employee retention?
+- How does attrition vary by job satisfaction?
 - Is attrition different across genders?
 - Which marital status group has the highest attrition?
 
@@ -145,3 +145,9 @@ HR-Analytics-PowerBI/
 # About This Project
 
 This project was built to practice business-oriented dashboard development rather than only creating visualizations. Every chart was designed to answer a specific HR business question and support data-driven decision-making.
+
+---
+
+## Validation and limitations
+
+Attrition comparisons are descriptive, not causal. Document group sizes, attrition-rate denominators and DAX measure definitions; avoid individual employment decisions based on demographic associations.
